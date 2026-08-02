@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Biotech Explained logo</title>
+  <rect width="64" height="64" rx="17" fill="#102317"/>
+  <path d="M21 13c17 8 5 29 22 38M43 13c-17 8-5 29-22 38" fill="none" stroke="#57f287" stroke-width="4" stroke-linecap="round"/>
+  <path d="M21 20h22M19 31h26M21 43h22" stroke="#caffd9" stroke-width="3" stroke-linecap="round"/>
+</svg>
